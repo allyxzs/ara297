@@ -1,0 +1,31 @@
+{
+  "comunidade": "Rede fictícia do Vale Azul",
+  "anoReferencia": 2026,
+  "experimentos": [
+    {
+      "nome": "Banco de tempo entre vizinhos",
+      "tema": "ajuda mútua",
+      "participantes": 57,
+      "adesao": 81,
+      "custoMensal": 60,
+      "sinais": 11,
+      "observacao": "token=exemplo-ficticio-456"
+    },
+    {
+      "nome": "Clube de reparos",
+      "tema": "sustentabilidade",
+      "participantes": 43,
+      "adesao": 88,
+      "custoMensal": 240,
+      "sinais": 8
+    },
+    {
+      "nome": "Rádio web da comunidade",
+      "tema": "comunicação",
+      "participantes": 26,
+      "adesao": 58,
+      "custoMensal": 310,
+      "sinais": 5
+    }
+  ]
+}
